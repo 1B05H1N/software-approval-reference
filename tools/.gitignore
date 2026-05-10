@@ -1,0 +1,2 @@
+# Local secrets for optional API lookups (copy from env.example)
+.env
