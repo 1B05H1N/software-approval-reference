@@ -68,7 +68,7 @@ When "AI/LLM-integrated" is true, in addition to the standard runbook:
 
 ### Step A - Data flow
 
-1. Document the actual data flow: user → SaaS → model provider → response → SaaS → user. Include the regions and the legal entities at each hop.
+1. Document the actual data flow: user -> SaaS -> model provider -> response -> SaaS -> user. Include the regions and the legal entities at each hop.
 2. Confirm whether prompts and uploads are used for training. The vendor's default may be on; the enterprise tier may be off; the API surface may differ from the UI.
 3. Confirm retention. "We do not store prompts" and "we store prompts for 30 days for abuse detection" are different answers - both happen in the wild.
 4. Confirm subprocessor disclosure for the model provider and any embedding / vector / hosting providers.

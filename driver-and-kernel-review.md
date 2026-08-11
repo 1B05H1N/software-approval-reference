@@ -57,7 +57,7 @@ If the driver appears on either list, the request is denied. Period.
 
 Test in a lab VM:
 
-1. Enable HVCI / Memory Integrity in Windows Security → Device Security → Core Isolation.
+1. Enable HVCI / Memory Integrity in Windows Security -> Device Security -> Core Isolation.
 2. Install the driver.
 3. Boot the VM and confirm:
    - The driver loads.

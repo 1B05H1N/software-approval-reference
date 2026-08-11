@@ -100,7 +100,7 @@ If the extension uses `nativeMessaging`, fetches remote code, or shows obfuscati
 
 ### Step 6 - Publisher and history check
 
-- Publisher name in the store and on the publisher's website. Mismatch → concern.
+- Publisher name in the store and on the publisher's website. Mismatch -> concern.
 - Publisher's other extensions - has this account shipped suspicious extensions before?
 - Ownership changes (Chrome Web Store does not always disclose ownership transfers; rely on third-party trackers and user reviews).
 - Manifest update URL points to the official store, not a vendor-controlled URL (private extensions are an exception that requires CISO approval).

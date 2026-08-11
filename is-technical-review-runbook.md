@@ -50,7 +50,7 @@ Context for digests, TLS, and signatures: [Cryptography and integrity](cryptogra
 3. Compute SHA-256:
    - Windows: `Get-FileHash -Algorithm SHA256 .\installer.exe`
    - macOS / Linux: `shasum -a 256 ./installer`
-4. Compare to the requester-submitted hash. Mismatch → deny and ask the requester to re-source.
+4. Compare to the requester-submitted hash. Mismatch -> deny and ask the requester to re-source.
 5. Record: download host, redirect chain, file size, computed SHA-256, downloader identity, download time.
 
 A reference helper for capturing all of the above in one pass: [`tools/compute-hash.sh`](tools/compute-hash.sh) and [`tools/compute-hash.ps1`](tools/compute-hash.ps1).
@@ -84,7 +84,7 @@ Signature support varies (RPM/DPKG GPG, AppImage signatures). Verify against the
 
 - Unsigned, ad-hoc signed, or self-signed: route to T4. Default deny unless a narrow business case is approved by the CISO.
 - Revoked or expired certificate: deny.
-- Recently issued certificate (≤ 90 days) by an obscure CA: elevate to T3 minimum and consider reverse engineering.
+- Recently issued certificate (<= 90 days) by an obscure CA: elevate to T3 minimum and consider reverse engineering.
 - EV certificate by an established issuer with a long history: typical of T1/T2.
 
 A reference helper that wraps both platforms: [`tools/verify-signing.sh`](tools/verify-signing.sh) and [`tools/verify-signing.ps1`](tools/verify-signing.ps1).

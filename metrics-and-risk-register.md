@@ -174,7 +174,7 @@ The metrics and risk register exist to support a phased rollout. The phases mirr
 ### Phase 2 - Technical depth and endpoint controls (Days 90 - 180)
 
 - Enable WDAC or AppLocker on Windows in audit mode; tune; enforce in pilot ring; phase to broad fleet.
-- Browser enterprise policy: report-only → default-deny + per-ID/per-version allowlist.
+- Browser enterprise policy: report-only -> default-deny + per-ID/per-version allowlist.
 - HVCI / Memory Integrity enabled; Microsoft Vulnerable Driver Blocklist enforced.
 - Reassessment cadence active. Baseline sweep waves 1 - 3.
 
@@ -189,9 +189,9 @@ The metrics and risk register exist to support a phased rollout. The phases mirr
 
 | Transition | Required sign-off |
 |---|---|
-| Phase 0 → Phase 1 | CISO acknowledges baseline; Risk Committee receives Phase 1 plan |
-| Phase 1 → Phase 2 | CISO confirms workflow live and two attestations completed |
-| Phase 2 → Phase 3 | CISO confirms enforce-mode active and baseline waves complete |
+| Phase 0 -> Phase 1 | CISO acknowledges baseline; Risk Committee receives Phase 1 plan |
+| Phase 1 -> Phase 2 | CISO confirms workflow live and two attestations completed |
+| Phase 2 -> Phase 3 | CISO confirms enforce-mode active and baseline waves complete |
 | Any net-new purchase | Business case approved per Standard |
 
 ---

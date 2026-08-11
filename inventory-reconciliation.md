@@ -109,11 +109,11 @@ Falcon Discover exposes installed application inventory through the [Discover AP
 
 ### Lookout - mobile app inventory
 
-Lookout exposes mobile app inventory per tenant in the console (Inventory → Apps). Export columns: `device_id`, `user`, `os`, `package_id`, `app_name`, `version`, `risk_classification`.
+Lookout exposes mobile app inventory per tenant in the console (Inventory -> Apps). Export columns: `device_id`, `user`, `os`, `package_id`, `app_name`, `version`, `risk_classification`.
 
 ### endpoint inventory tool (for example KACE) - software inventory
 
-Use the built-in software report (Inventory → Software → Reports) and export to CSV with columns: `machine_name`, `assigned_user`, `publisher`, `display_name`, `display_version`, `install_date`.
+Use the built-in software report (Inventory -> Software -> Reports) and export to CSV with columns: `machine_name`, `assigned_user`, `publisher`, `display_name`, `display_version`, `install_date`.
 
 ---
 
@@ -129,7 +129,7 @@ Each owner pulls their export and uploads to the agreed shared location with nam
 2. Publisher normalization rules (codify in script):
    - Lowercase.
    - Strip `, inc.`, `, llc`, `corp.`, `corporation`, `gmbh`, `ltd.`, `co.,`.
-   - Replace common aliases (e.g., `microsoft corporation` → `microsoft`).
+   - Replace common aliases (e.g., `microsoft corporation` -> `microsoft`).
 3. Product normalization: lowercase, strip embedded version suffixes, strip architecture suffixes (`(x64)`, `(x86)`).
 4. Version normalization: parse to semantic when possible; otherwise keep original and mark `version_normalized` null.
 5. Dedupe within source by (`asset_id`, `publisher`, `product`, `version`).
@@ -140,9 +140,9 @@ Each owner pulls their export and uploads to the agreed shared location with nam
 1. Left-join the canonical table to inventory records by (`publisher`, `product`, `version_normalized`); record `inventory_record_id` and `inventory_status`.
 2. Map (`publisher`, `product`, `category`) to a Catalog ID where possible; assign `tier_assigned` from the catalog.
 3. Auto-flag categories that always require review:
-   - `Extension`, `Driver`, `Agent` → minimum T3 unless the catalog assigns higher.
-   - `SaaS-OAuth` with delegated or application permissions to Mail, Files, Directory, or Customer data → T3.
-   - Unsigned binaries (when CrowdStrike or MDE flag) → T4.
+   - `Extension`, `Driver`, `Agent` -> minimum T3 unless the catalog assigns higher.
+   - `SaaS-OAuth` with delegated or application permissions to Mail, Files, Directory, or Customer data -> T3.
+   - Unsigned binaries (when CrowdStrike or MDE flag) -> T4.
 
 A reference helper that performs the join and tier assignment: [`tools/reconcile-inventory.py`](tools/reconcile-inventory.py).
 

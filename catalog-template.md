@@ -232,7 +232,7 @@ The catalog is opinionated by design. Edit it.
 | Subtype | Any |
 | Default tier | Inherits from underlying type, minimum T2 |
 | Stakeholder review | Executive security approval mandatory per policy, with technical security oversight; TPRM and inventory program as applicable. |
-| Evidence | Exception register entry, compensating controls, sunset date (≤ 12 months) |
+| Evidence | Exception register entry, compensating controls, sunset date (<= 12 months) |
 | Reassessment | At sunset date; quarterly review by executive security or delegate |
 | Deployment | As-is; isolation if practicable |
 | Basis | All applicable |

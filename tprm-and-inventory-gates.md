@@ -112,7 +112,7 @@ Watch for the common pattern: a request starts as "free trial" and becomes "paid
 
 ## Practical recommendation: parallel, not serial
 
-Run TPRM and inventory determinations as **parallel** lanes alongside IS and the threat and detection review lane. If you serialize (IS → security operations → TPRM → inventory), even a clean T1 request takes a month. If you parallelize, a clean T1 closes in a week.
+Run TPRM and inventory determinations as **parallel** lanes alongside IS and the threat and detection review lane. If you serialize (IS -> security operations -> TPRM -> inventory), even a clean T1 request takes a month. If you parallelize, a clean T1 closes in a week.
 
 The state machine for "Approved to Deploy" still requires all required lanes Closed Complete; parallel means starting them at the same time, not skipping any.
 
